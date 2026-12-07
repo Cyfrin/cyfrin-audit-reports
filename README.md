@@ -4,14 +4,18 @@
 
 | Audit Start | Audit End  | Report                                                                                    | Tech                | C   | H   | M   | L   | I   | G   |
 | ----------- | ---------- | ----------------------------------------------------------------------------------------- | ------------------- | --- | --- | --- | --- | --- | --- |
+| 2026-11-28  | 2026-11-29 | REDACTED SE E B B                                                                         | TradFi, Real-World Assets, Securities Tokenization, Cross-Chain, Wormhole |   0 |   0 |   1 |   7 |   4 |   0 |
+| 2026-11-23  | 2026-11-27 | [Aragon Capital Tree](./reports/2026-12-07-cyfrin-aragon-capital-tree-v2.0.pdf)           | DAO, Treasury, Dutch Auction |   0 |   0 |   2 |  20 |  18 |   1 |
 | 2026-11-17  | 2026-11-23 | REDACTED AM S E                                                                           | TradFi, Cross-Chain, Payments, Stellar, Soroban, Rust |   0 |   0 |   0 |   8 |  12 |   2 |
 | 2026-11-12  | 2026-11-12 | [Securitize EVM On/Off Ramp](./reports/2026-11-13-cyfrin-securitize-evm-on-off-ramp-v2.0.pdf) | TradFi, Real-World Assets, Securities Tokenization, EIP-712, Signature Authorization |   0 |   0 |   0 |   1 |   0 |   0 |
 | 2026-11-11  | 2026-11-12 | [ECOREAL V3](./reports/2026-11-12-cyfrin-ecoreal-v3-v2.0.pdf)                             | AMM, Uniswap V2 LP, Fee-on-Transfer |   0 |   0 |   2 |   6 |   4 |   0 |
+| 2026-11-09  | 2026-11-27 | REDACTED SE E B O                                                                         | TradFi, Real-World Assets, Securities Tokenization, Cross-Chain, Wormhole |   0 |   0 |   7 |  14 |  22 |   0 |
 | 2026-11-09  | 2026-11-13 | [BENQI FIFO Withdrawals](./reports/2026-11-23-cyfrin-benqi-fifo-withdrawals-v2.0.pdf)     | Liquid Staking      |   0 |   0 |   0 |   2 |   5 |   1 |
 | 2026-11-06  | 2026-11-16 | REDACTED SE C B                                                                           | TradFi, Real-World Assets, Securities Tokenization, Cross-Chain, Chainlink CCIP, Rust, Solana |   0 |   1 |   7 |  16 |   4 |   0 |
 | 2026-11-04  | 2026-11-04 | REDACTED WI S B R                                                                         | Stablecoin, EIP3009 |   0 |   0 |   0 |   0 |   1 |   0 |
 | 2026-11-02  | 2026-11-16 | [SandCastle](./reports/2026-11-17-cyfrin-sandcastle-v2.0.pdf)                             | Lending, Morpho, CLM, Concentrated Liquidity, NFT, Chainlink, Uniswap, Aerodrome |   0 |   1 |   6 |  23 |   6 |   0 |
 | 2026-11-02  | 2026-11-05 | REDACTED TQ Z                                                                             | Stablecoin, Yield, Real-World Assets, Permissioned Token |   0 |   0 |   1 |   5 |   0 |   0 |
+| 2026-10-28  | 2026-11-24 | REDACTED VI                                                                               | Stablecoin, AMM, UniswapV4 Hooks, Vault, Yield, ERC4626, ERC7540, Formal Verification |   0 |   3 |  14 |  26 |  12 |   0 |
 | 2026-10-28  | 2026-11-10 | [OkuMoney](./reports/2026-11-12-cyfrin-okumoney-v2.0.pdf)                                 | Stablecoin, Yield, Real-World Assets, PSM, Rebasing, Cross-Chain, Bridge, Solana, Rust |   0 |   0 |   2 |   8 |   8 |   0 |
 | 2026-10-28  | 2026-11-04 | REDACTED SE S S 3                                                                         | TradFi, Real-World Assets, Securities Tokenization, Rust, Solana, Token-2022, sRFC-37 |   0 |   0 |   2 |  10 |   2 |   0 |
 | 2026-10-28  | 2026-10-30 | REDACTED MK M C                                                                           | TradFi, Real-World Assets, Securities Tokenization, Timelock |   0 |   0 |   0 |   7 |  18 |   3 |
@@ -22,6 +26,7 @@
 | 2026-10-16  | 2026-11-03 | [vibe/vibe](./reports/2026-11-06-cyfrin-vibe-vibe-v2.0.pdf)                               | Token Sale, AMM, UniswapV4 Hooks, Bonding Curve |   0 |   0 |   5 |  22 |  16 |   0 |
 | 2026-10-16  | 2026-10-19 | REDACTED SE E D S A                                                                       | TradFi, Real-World Assets, Securities Tokenization, ERC-8056, Rebasing |   0 |   0 |   0 |   1 |   5 |   0 |
 | 2026-10-14  | 2026-10-16 | [Ondo Scheduled Oracle Switch](./reports/2026-10-31-cyfrin-ondo-scheduled-oracle-switch-v2.0.pdf) | Real-World Assets, Stablecoin, Oracle |   0 |   0 |   0 |   3 |   9 |   0 |
+| 2026-10-12  | 2026-11-20 | REDACTED AE V                                                                             | Vault, Lending, Real-World Assets, ERC7540, Formal Verification |   0 |   1 |  28 | 116 |  73 |   7 |
 | 2026-10-12  | 2026-10-27 | REDACTED AD W                                                                             | Gaming, NFT, Cross-Chain, Bridge, Cryptography, BLS12-381 |   0 |   0 |   1 |  20 |  10 |   0 |
 | 2026-10-12  | 2026-10-23 | [GlazeCorp](./reports/2026-10-31-cyfrin-glazecorp-v2.0.pdf)                               | Token Sale, AMM, UniswapV4 Hooks, Dutch Auction |   0 |   0 |   0 |   3 |   7 |   1 |
 | 2026-10-12  | 2026-10-13 | REDACTED MK V M H                                                                         | Account Abstraction, Smart Wallet, ERC4337, BoringVault Integration, ERC1271 |   0 |   0 |   0 |   4 |   7 |   0 |
@@ -312,7 +317,7 @@
 | 2023-03-10  | 2023-03-24 | [Beanstalk Wells v2.0](./reports/2023-06-16-cyfrin-beanstalk-wells.pdf)                   | Constant Func AMM   | n/a |   4 |   2 |   3 |  18 |   2 |
 | 2023-02-07  | 2023-02-24 | [Beanstalk Wells v0.1](./reports/2023-03-13-beanstalk_wells_v0.1.pdf)                     | Constant Func AMM   | n/a |   4 |   3 |   1 |  10 |   2 |
 | 2023-02-06  | 2023-02-13 | [LinkPool LiquidSDIndexPool](./reports/2023-03-07-linkpool_liquid_sd_index_pool.pdf)      | Liquid Staking      | n/a |   2 |   5 |  10 |   9 |  13 |
-|             | **Total**  |                                                                                           | _(308 reports)_ | 127 | 361 | 1028 | 2084 | 2345 | 873 |
+|             | **Total**  |                                                                                           | _(313 reports)_ | 127 | 365 | 1080 | 2267 | 2474 | 881 |
 
 
 ## Legend
@@ -332,8 +337,10 @@
 
 | Report                                                                                    | C   | H   | M   | L   | I   | G   |
 | ----------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- |
+| REDACTED SE E B B                                                                         |   0 |   0 |   1 |   7 |   4 |   0 |
 | REDACTED AM S E                                                                           |   0 |   0 |   0 |   8 |  12 |   2 |
 | [Securitize EVM On/Off Ramp](./reports/2026-11-13-cyfrin-securitize-evm-on-off-ramp-v2.0.pdf) |   0 |   0 |   0 |   1 |   0 |   0 |
+| REDACTED SE E B O                                                                         |   0 |   0 |   7 |  14 |  22 |   0 |
 | REDACTED SE C B                                                                           |   0 |   1 |   7 |  16 |   4 |   0 |
 | REDACTED TQ Z                                                                             |   0 |   0 |   1 |   5 |   0 |   0 |
 | [OkuMoney](./reports/2026-11-12-cyfrin-okumoney-v2.0.pdf)                                 |   0 |   0 |   2 |   8 |   8 |   0 |
@@ -344,6 +351,7 @@
 | REDACTED WI C L                                                                           |   0 |   1 |   4 |  21 |   5 |   0 |
 | REDACTED SE E D S A                                                                       |   0 |   0 |   0 |   1 |   5 |   0 |
 | [Ondo Scheduled Oracle Switch](./reports/2026-10-31-cyfrin-ondo-scheduled-oracle-switch-v2.0.pdf) |   0 |   0 |   0 |   3 |   9 |   0 |
+| REDACTED AE V                                                                             |   0 |   1 |  28 | 116 |  73 |   7 |
 | REDACTED KO A C                                                                           |   0 |   0 |   0 |   4 |   9 |   2 |
 | REDACTED SE T A V                                                                         |   0 |   0 |   1 |   6 |   8 |   0 |
 | REDACTED SL E R                                                                           |   1 |   4 |   8 |  11 |  14 |   0 |
@@ -426,8 +434,8 @@
 | [Securitize Vault V1](./reports/2024-08-10-cyfrin-securitize-vault-v1-v2.0.pdf)           |   1 |   0 |   0 |   1 |   4 |   1 |
 | [Securitize Redemptions](./reports/2024-07-18-cyfrin-securitize-redemptions-v2.0.pdf)     |   2 |   3 |   4 |   6 |   3 |   0 |
 | [Ondo Finance](./reports/2024-04-18-cyfrin-ondo-finance-v2.0.pdf)                         |   0 |   0 |   0 |   7 |   7 |  10 |
-| **Total** _(94 reports)_                                                                  |  31 |  73 | 284 | 656 | 670 | 230 |
-| **Average Findings Per Audit**<br>* Crit/High 1.11<br>* Medium 3.02<br>* Low 6.98<br>* Info 7.13<br>* Gas 2.45 |
+| **Total** _(97 reports)_                                                                  |  31 |  74 | 320 | 793 | 769 | 237 |
+| **Average Findings Per Audit**<br>* Crit/High 1.08<br>* Medium 3.3<br>* Low 8.18<br>* Info 7.93<br>* Gas 2.44 |
 
 
 ## ERC4626 / Vault / Yield
@@ -435,9 +443,11 @@
 | Report                                                                                    | C   | H   | M   | L   | I   | G   |
 | ----------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- |
 | REDACTED TQ Z                                                                             |   0 |   0 |   1 |   5 |   0 |   0 |
+| REDACTED VI                                                                               |   0 |   3 |  14 |  26 |  12 |   0 |
 | [OkuMoney](./reports/2026-11-12-cyfrin-okumoney-v2.0.pdf)                                 |   0 |   0 |   2 |   8 |   8 |   0 |
 | REDACTED WI C L                                                                           |   0 |   1 |   4 |  21 |   5 |   0 |
 | [Yieldy EVM Contracts](./reports/2026-11-12-cyfrin-yieldy-evm-contracts-v2.0.pdf)         |   0 |   0 |   1 |  22 |  16 |   5 |
+| REDACTED AE V                                                                             |   0 |   1 |  28 | 116 |  73 |   7 |
 | REDACTED MK V M H                                                                         |   0 |   0 |   0 |   4 |   7 |   0 |
 | REDACTED SE T A V                                                                         |   0 |   0 |   1 |   6 |   8 |   0 |
 | REDACTED SL E R                                                                           |   1 |   4 |   8 |  11 |  14 |   0 |
@@ -514,15 +524,17 @@
 | [Stake Pet](./reports/2023-09-19-cyfrin-stakepet.pdf)                                     | n/a |   2 |   1 |   2 |   0 |   6 |
 | [Woosh Deposit Vault](./reports/2023-09-06-cyfrin-woosh.pdf)                              | n/a |   0 |   2 |   1 |   3 |   4 |
 | [Dolomite Margin](./reports/2023-08-26-cyfrin-dolomite-margin.pdf)                        | n/a |   0 |   5 |   6 |   4 |   0 |
-| **Total** _(80 reports)_                                                                  |  62 | 146 | 413 | 718 | 702 | 226 |
-| **Average Findings Per Audit**<br>* Crit/High 2.6<br>* Medium 5.16<br>* Low 8.98<br>* Info 8.78<br>* Gas 2.82 |
+| **Total** _(82 reports)_                                                                  |  62 | 150 | 455 | 860 | 787 | 233 |
+| **Average Findings Per Audit**<br>* Crit/High 2.59<br>* Medium 5.55<br>* Low 10.49<br>* Info 9.6<br>* Gas 2.84 |
 
 
 ## Cross-Chain / Wormhole / Chainlink CCIP / LayerZero / L2<->L1
 
 | Report                                                                                    | C   | H   | M   | L   | I   | G   |
 | ----------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- |
+| REDACTED SE E B B                                                                         |   0 |   0 |   1 |   7 |   4 |   0 |
 | REDACTED AM S E                                                                           |   0 |   0 |   0 |   8 |  12 |   2 |
+| REDACTED SE E B O                                                                         |   0 |   0 |   7 |  14 |  22 |   0 |
 | REDACTED SE C B                                                                           |   0 |   1 |   7 |  16 |   4 |   0 |
 | [OkuMoney](./reports/2026-11-12-cyfrin-okumoney-v2.0.pdf)                                 |   0 |   0 |   2 |   8 |   8 |   0 |
 | REDACTED WI C L                                                                           |   0 |   1 |   4 |  21 |   5 |   0 |
@@ -584,8 +596,8 @@
 | [Wormhole EVM-CCTP](./reports/2024-04-09-cyfrin-wormhole-evm-cctp-v2-1.pdf)               |   0 |   0 |   2 |   3 |   8 |   0 |
 | [Wormhole Thermae](./reports/2024-01-10-cyfrin-wormhole-thermae-v2.1.pdf)                 |   0 |   1 |   2 |   1 |   5 |   3 |
 | [Hyperliquid Dex](./reports/2023-04-11-cyfrin-hyperliquid-dex-report.pdf)                 | n/a |   0 |   2 |   1 |  15 |   0 |
-| **Total** _(62 reports)_                                                                  |  15 |  68 | 205 | 486 | 493 | 138 |
-| **Average Findings Per Audit**<br>* Crit/High 1.34<br>* Medium 3.31<br>* Low 7.84<br>* Info 7.95<br>* Gas 2.23 |
+| **Total** _(64 reports)_                                                                  |  15 |  68 | 213 | 507 | 519 | 138 |
+| **Average Findings Per Audit**<br>* Crit/High 1.3<br>* Medium 3.33<br>* Low 7.92<br>* Info 8.11<br>* Gas 2.16 |
 
 
 ## Perpetuals / Leverage / Lending / Borrowing
@@ -594,6 +606,7 @@
 | ----------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- |
 | [SandCastle](./reports/2026-11-17-cyfrin-sandcastle-v2.0.pdf)                             |   0 |   1 |   6 |  23 |   6 |   0 |
 | REDACTED WI C L                                                                           |   0 |   1 |   4 |  21 |   5 |   0 |
+| REDACTED AE V                                                                             |   0 |   1 |  28 | 116 |  73 |   7 |
 | REDACTED PS                                                                               |   1 |   0 |   4 |  14 |  19 |   0 |
 | [GreekFi Oracle](./reports/2026-09-08-cyfrin-greekfi-oracle-v2.0.pdf)                     |   0 |   0 |   2 |   1 |   4 |   0 |
 | REDACTED WI R P                                                                           |   0 |   0 |   3 |   8 |  14 |   1 |
@@ -625,8 +638,8 @@
 | [Zaros](./reports/2024-07-13-cyfrin-zaros-v2.0.pdf)                                       |   5 |   3 |  12 |  12 |   7 |  24 |
 | [Goldilocks](./reports/2024-04-14-cyfrin-goldilocks-v1.1.pdf)                             |   0 |   6 |   6 |   7 |   2 |   5 |
 | [Dolomite Margin](./reports/2023-08-26-cyfrin-dolomite-margin.pdf)                        | n/a |   0 |   5 |   6 |   4 |   0 |
-| **Total** _(33 reports)_                                                                  |  33 |  77 | 215 | 344 | 318 | 116 |
-| **Average Findings Per Audit**<br>* Crit/High 3.33<br>* Medium 6.52<br>* Low 10.42<br>* Info 9.64<br>* Gas 3.52 |
+| **Total** _(34 reports)_                                                                  |  33 |  78 | 243 | 460 | 391 | 123 |
+| **Average Findings Per Audit**<br>* Crit/High 3.26<br>* Medium 7.15<br>* Low 13.53<br>* Info 11.5<br>* Gas 3.62 |
 
 
 ## Stablecoin
@@ -635,6 +648,7 @@
 | ----------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- |
 | REDACTED WI S B R                                                                         |   0 |   0 |   0 |   0 |   1 |   0 |
 | REDACTED TQ Z                                                                             |   0 |   0 |   1 |   5 |   0 |   0 |
+| REDACTED VI                                                                               |   0 |   3 |  14 |  26 |  12 |   0 |
 | [OkuMoney](./reports/2026-11-12-cyfrin-okumoney-v2.0.pdf)                                 |   0 |   0 |   2 |   8 |   8 |   0 |
 | REDACTED WI C L                                                                           |   0 |   1 |   4 |  21 |   5 |   0 |
 | [Yieldy EVM Contracts](./reports/2026-11-12-cyfrin-yieldy-evm-contracts-v2.0.pdf)         |   0 |   0 |   1 |  22 |  16 |   5 |
@@ -665,8 +679,8 @@
 | [Beanstalk BIP-39](./reports/2024-05-02-cyfrin-beanstalk-bip-39-v1-2.pdf)                 |   0 |   2 |   4 |   6 |   9 |   6 |
 | [Beanstalk BIP-38](./reports/2023-10-13-cyfrin-beanstalk-bip-38.pdf)                      | n/a |   1 |   1 |   1 |  13 |   0 |
 | [Beanstalk](./reports/2023-09-12-cyfrin-beanstalk.pdf)                                    | n/a |   2 |   4 |  11 |  35 |  11 |
-| **Total** _(32 reports)_                                                                  |  23 |  47 |  96 | 262 | 299 |  61 |
-| **Average Findings Per Audit**<br>* Crit/High 2.19<br>* Medium 3<br>* Low 8.19<br>* Info 9.34<br>* Gas 1.91 |
+| **Total** _(33 reports)_                                                                  |  23 |  50 | 110 | 288 | 311 |  61 |
+| **Average Findings Per Audit**<br>* Crit/High 2.21<br>* Medium 3.33<br>* Low 8.73<br>* Info 9.42<br>* Gas 1.85 |
 
 
 ## CLM / DEX / AMM / Concentrated Liquidity
@@ -675,6 +689,7 @@
 | ----------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- |
 | [ECOREAL V3](./reports/2026-11-12-cyfrin-ecoreal-v3-v2.0.pdf)                             |   0 |   0 |   2 |   6 |   4 |   0 |
 | [SandCastle](./reports/2026-11-17-cyfrin-sandcastle-v2.0.pdf)                             |   0 |   1 |   6 |  23 |   6 |   0 |
+| REDACTED VI                                                                               |   0 |   3 |  14 |  26 |  12 |   0 |
 | [vibe/vibe](./reports/2026-11-06-cyfrin-vibe-vibe-v2.0.pdf)                               |   0 |   0 |   5 |  22 |  16 |   0 |
 | [GlazeCorp](./reports/2026-10-31-cyfrin-glazecorp-v2.0.pdf)                               |   0 |   0 |   0 |   3 |   7 |   1 |
 | [Securitize SVM Jump Router Market Account](./reports/2026-09-29-cyfrin-securitize-svm-jump-router-market-account-v2.0.pdf) |   0 |   0 |   0 |   0 |   2 |   0 |
@@ -704,8 +719,8 @@
 | [Sudoswap sudoAMM v2](./reports/2023-06-01-sudoswap-report.pdf)                           | n/a |   3 |   4 |   3 |   6 |   4 |
 | [Beanstalk Wells v2.0](./reports/2023-06-16-cyfrin-beanstalk-wells.pdf)                   | n/a |   4 |   2 |   3 |  18 |   2 |
 | [Beanstalk Wells v0.1](./reports/2023-03-13-beanstalk_wells_v0.1.pdf)                     | n/a |   4 |   3 |   1 |  10 |   2 |
-| **Total** _(31 reports)_                                                                  |  11 |  77 | 156 | 258 | 282 | 113 |
-| **Average Findings Per Audit**<br>* Crit/High 2.84<br>* Medium 5.03<br>* Low 8.32<br>* Info 9.1<br>* Gas 3.65 |
+| **Total** _(32 reports)_                                                                  |  11 |  80 | 170 | 284 | 294 | 113 |
+| **Average Findings Per Audit**<br>* Crit/High 2.84<br>* Medium 5.31<br>* Low 8.88<br>* Info 9.19<br>* Gas 3.53 |
 
 
 ## Chainlink Integration
@@ -787,6 +802,8 @@
 
 | Report                                                                                    | C   | H   | M   | L   | I   | G   |
 | ----------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- |
+| REDACTED VI                                                                               |   0 |   3 |  14 |  26 |  12 |   0 |
+| REDACTED AE V                                                                             |   0 |   1 |  28 | 116 |  73 |   7 |
 | REDACTED PS                                                                               |   1 |   0 |   4 |  14 |  19 |   0 |
 | [Lido Lend](./reports/2026-10-26-cyfrin-lido-lend-v2.0.pdf), Human Formal Verf. [Part 1](./reports/2026-09-01-cyfrin-lido-lend-part1-FV-v2.0.pdf), [Part 2](./reports/2026-09-15-cyfrin-lido-lend-part2-FV-v2.0.pdf) |   0 |   0 |   8 |  27 |  21 |   6 |
 | [Lotus](./reports/2026-11-12-cyfrin-lotus-v2.0.pdf), [(Human Formal Verf.)](./reports/2026-08-19-cyfrin-lotus-fv-v2.0.pdf) |   0 |   6 |  14 |  26 |  29 |   6 |
@@ -810,8 +827,8 @@
 | [Sorella L2 Angstrom](./reports/2025-10-01-cyfrin-sorella-l2-angstrom-v2.1.pdf), [(Human Formal Verf.)](./reports/2025-10-01-cyfrin-sorella-l2-angstrom-v2.1.fv.pdf) |   0 |   1 |   4 |   5 |   8 |   6 |
 | [Licredity](./reports/2025-09-01-cyfrin-licredity-v2.0.pdf), [(Human Formal Verf.)](./reports/2025-09-01-cyfrin-licredity-v2.0.fv.pdf) |   2 |   2 |   1 |   4 |  13 |   0 |
 | REDACTED HD                                                                               |   6 |  13 |  11 |  15 |  29 |  26 |
-| **Total** _(23 reports)_                                                                  |  16 |  71 | 165 | 253 | 317 | 124 |
-| **Average Findings Per Audit**<br>* Crit/High 3.78<br>* Medium 7.17<br>* Low 11<br>* Info 13.78<br>* Gas 5.39 |
+| **Total** _(25 reports)_                                                                  |  16 |  75 | 207 | 395 | 402 | 131 |
+| **Average Findings Per Audit**<br>* Crit/High 3.64<br>* Medium 8.28<br>* Low 15.8<br>* Info 16.08<br>* Gas 5.24 |
 
 
 ## NFT
@@ -876,6 +893,7 @@
 
 | Report                                                                                    | C   | H   | M   | L   | I   | G   |
 | ----------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- |
+| [Aragon Capital Tree](./reports/2026-12-07-cyfrin-aragon-capital-tree-v2.0.pdf)           |   0 |   0 |   2 |  20 |  18 |   1 |
 | [Note Systems Smart Contracts](./reports/2026-10-30-cyfrin-note-systems-smart-contracts-v2.0.pdf) |   0 |   1 |  41 | 101 |  34 |   6 |
 | REDACTED PS                                                                               |   1 |   0 |   4 |  14 |  19 |   0 |
 | [Armada Crowdfund & Governance](./reports/2026-05-13-cyfrin-armada-crowdfund-governance-v2.0.pdf), [(Human Formal Verf.)](./reports/2026-05-13-cyfrin-armada-crowdfund-governance-fv-v2.0.pdf) |   0 |   3 |  10 |  15 |  15 |  11 |
@@ -892,8 +910,32 @@
 | [TempleDAO](./reports/2024-06-17-cyfrin-templedao-v2.1.pdf)                               |   0 |   3 |  10 |   4 |   4 |   0 |
 | [Goldilocks](./reports/2024-04-14-cyfrin-goldilocks-v1.1.pdf)                             |   0 |   6 |   6 |   7 |   2 |   5 |
 | [DeXe](./reports/2023-11-10-cyfrin-dexe-v2.0.pdf) (\*)                                    |   3 |   9 |  14 |   4 |   8 |   8 |
-| **Total** _(16 reports)_                                                                  |   8 |  55 | 149 | 214 | 165 |  39 |
-| **Average Findings Per Audit**<br>* Crit/High 3.94<br>* Medium 9.31<br>* Low 13.38<br>* Info 10.31<br>* Gas 2.44 |
+| **Total** _(17 reports)_                                                                  |   8 |  55 | 151 | 234 | 183 |  40 |
+| **Average Findings Per Audit**<br>* Crit/High 3.71<br>* Medium 8.88<br>* Low 13.76<br>* Info 10.76<br>* Gas 2.35 |
+
+
+## UniswapV4 Hooks
+
+| Report                                                                                    | C   | H   | M   | L   | I   | G   |
+| ----------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- |
+| REDACTED VI                                                                               |   0 |   3 |  14 |  26 |  12 |   0 |
+| REDACTED SE E T                                                                           |   0 |   0 |   0 |   2 |   2 |   0 |
+| [vibe/vibe](./reports/2026-11-06-cyfrin-vibe-vibe-v2.0.pdf)                               |   0 |   0 |   5 |  22 |  16 |   0 |
+| [GlazeCorp](./reports/2026-10-31-cyfrin-glazecorp-v2.0.pdf)                               |   0 |   0 |   0 |   3 |   7 |   1 |
+| [Steer Phantom Liquidity Hook](./reports/2026-11-03-cyfrin-steer-phantom-liquidity-hook-v2.0.pdf) |   0 |   0 |   5 |  41 |  19 |   5 |
+| [Dowgo](./reports/2026-10-08-cyfrin-dowgo-v2.0.pdf)                                       |   0 |   0 |   5 |   4 |   1 |   0 |
+| REDACTED VS P H                                                                           |   0 |   0 |   1 |   3 |   8 |   0 |
+| [Sorella L2 Angstrom](./reports/2025-10-01-cyfrin-sorella-l2-angstrom-v2.1.pdf), [(Human Formal Verf.)](./reports/2025-10-01-cyfrin-sorella-l2-angstrom-v2.1.fv.pdf) |   0 |   1 |   4 |   5 |   8 |   6 |
+| REDACTED BI C D                                                                           |   0 |   2 |   3 |   2 |   0 |   1 |
+| [Licredity](./reports/2025-09-01-cyfrin-licredity-v2.0.pdf), [(Human Formal Verf.)](./reports/2025-09-01-cyfrin-licredity-v2.0.fv.pdf) |   2 |   2 |   1 |   4 |  13 |   0 |
+| REDACTED HD                                                                               |   6 |  13 |  11 |  15 |  29 |  26 |
+| [Bunni Fee Override Hooklet](./reports/2025-07-19-cyfrin-bunni-fee-override-hooklet-v2.0.pdf) |   0 |   0 |   1 |   1 |   4 |   0 |
+| [VII Finance](./reports/2025-07-15-cyfrin-vii-v2.0.pdf)                                   |   1 |   2 |   2 |   3 |   2 |   0 |
+| [EulerSwap](./reports/2025-06-06-cyfrin-eulerswap-v2.1.pdf)                               |   0 |   0 |   0 |   2 |   3 |   2 |
+| [Bunni v2](reports/2025-06-10-cyfrin-bunni-v2.1.pdf)                                      |   1 |   1 |  16 |   7 |  20 |   5 |
+| [Paladin Valkyrie](./reports/2025-03-12-cyfrin-paladin-valkyrie-v2.0.pdf)                 |   3 |  12 |   7 |   7 |   6 |   6 |
+| **Total** _(16 reports)_                                                                  |  13 |  36 |  75 | 147 | 150 |  52 |
+| **Average Findings Per Audit**<br>* Crit/High 3.06<br>* Medium 4.69<br>* Low 9.19<br>* Info 9.38<br>* Gas 3.25 |
 
 
 ## ERC4337 / Account Abstraction / Smart Wallet
@@ -918,29 +960,6 @@
 | [Metamask Delegation Framework 1](./reports/2025-03-18-cyfrin-Metamask-DelegationFramework1-v2.0.pdf) |   0 |   1 |   2 |   5 |   4 |   1 |
 | **Total** _(16 reports)_                                                                  |   1 |   9 |  25 |  74 |  92 |  26 |
 | **Average Findings Per Audit**<br>* Crit/High 0.62<br>* Medium 1.56<br>* Low 4.62<br>* Info 5.75<br>* Gas 1.62 |
-
-
-## UniswapV4 Hooks
-
-| Report                                                                                    | C   | H   | M   | L   | I   | G   |
-| ----------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- |
-| REDACTED SE E T                                                                           |   0 |   0 |   0 |   2 |   2 |   0 |
-| [vibe/vibe](./reports/2026-11-06-cyfrin-vibe-vibe-v2.0.pdf)                               |   0 |   0 |   5 |  22 |  16 |   0 |
-| [GlazeCorp](./reports/2026-10-31-cyfrin-glazecorp-v2.0.pdf)                               |   0 |   0 |   0 |   3 |   7 |   1 |
-| [Steer Phantom Liquidity Hook](./reports/2026-11-03-cyfrin-steer-phantom-liquidity-hook-v2.0.pdf) |   0 |   0 |   5 |  41 |  19 |   5 |
-| [Dowgo](./reports/2026-10-08-cyfrin-dowgo-v2.0.pdf)                                       |   0 |   0 |   5 |   4 |   1 |   0 |
-| REDACTED VS P H                                                                           |   0 |   0 |   1 |   3 |   8 |   0 |
-| [Sorella L2 Angstrom](./reports/2025-10-01-cyfrin-sorella-l2-angstrom-v2.1.pdf), [(Human Formal Verf.)](./reports/2025-10-01-cyfrin-sorella-l2-angstrom-v2.1.fv.pdf) |   0 |   1 |   4 |   5 |   8 |   6 |
-| REDACTED BI C D                                                                           |   0 |   2 |   3 |   2 |   0 |   1 |
-| [Licredity](./reports/2025-09-01-cyfrin-licredity-v2.0.pdf), [(Human Formal Verf.)](./reports/2025-09-01-cyfrin-licredity-v2.0.fv.pdf) |   2 |   2 |   1 |   4 |  13 |   0 |
-| REDACTED HD                                                                               |   6 |  13 |  11 |  15 |  29 |  26 |
-| [Bunni Fee Override Hooklet](./reports/2025-07-19-cyfrin-bunni-fee-override-hooklet-v2.0.pdf) |   0 |   0 |   1 |   1 |   4 |   0 |
-| [VII Finance](./reports/2025-07-15-cyfrin-vii-v2.0.pdf)                                   |   1 |   2 |   2 |   3 |   2 |   0 |
-| [EulerSwap](./reports/2025-06-06-cyfrin-eulerswap-v2.1.pdf)                               |   0 |   0 |   0 |   2 |   3 |   2 |
-| [Bunni v2](reports/2025-06-10-cyfrin-bunni-v2.1.pdf)                                      |   1 |   1 |  16 |   7 |  20 |   5 |
-| [Paladin Valkyrie](./reports/2025-03-12-cyfrin-paladin-valkyrie-v2.0.pdf)                 |   3 |  12 |   7 |   7 |   6 |   6 |
-| **Total** _(15 reports)_                                                                  |  13 |  33 |  61 | 121 | 138 |  52 |
-| **Average Findings Per Audit**<br>* Crit/High 3.07<br>* Medium 4.07<br>* Low 8.07<br>* Info 9.2<br>* Gas 3.47 |
 
 
 ## Token Sale / Crowd Funding
@@ -1211,6 +1230,7 @@
 
 | Report                                                                                    | Tech                | C   | H   | M   | L   | I   | G   |
 | ----------------------------------------------------------------------------------------- | ------------------- | --- | --- | --- | --- | --- | --- |
+| REDACTED AE V                                                                             | Vault, Lending, Real-World Assets, ERC7540, Formal Verification |   0 |   1 |  28 | 116 |  73 |   7 |
 | REDACTED PS                                                                               | Stablecoin, CDP, Bonding Curve, Lending, DAO, Formal Verification |   1 |   0 |   4 |  14 |  19 |   0 |
 | [GreekFi Core](./reports/2026-09-08-cyfrin-greekfi-core-v2.0.pdf)                         | Options, Derivatives |   0 |   0 |   1 |   4 |   9 |   3 |
 | [GreekFi Oracle](./reports/2026-09-08-cyfrin-greekfi-oracle-v2.0.pdf)                     | Options, Derivatives, Oracle, Lending, Morpho, Chainlink |   0 |   0 |   2 |   1 |   4 |   0 |
@@ -1264,14 +1284,15 @@
 | [One World Project](./reports/2024-10-29-cyfrin-one-world-project-v2.0.pdf)               | DAO, ERC1155        |   2 |   2 |   8 |   5 |  20 |   1 |
 | [BENQI Ignite](./reports/2024-12-11-cyfrin-benqi-ignite-v2.0.pdf)                         | Liquid Staking      |   0 |   1 |   5 |   5 |  14 |   5 |
 | [The Standard Smart Vault](./reports/2024-09-13-cyfrin-the-standard-smart-vault-v2.0.pdf) | Stablecoin, Lending, Vault |   2 |   2 |   3 |   8 |   5 |   2 |
-| **Total** _(53 reports)_                                                                  |                     |  16 |  38 | 140 | 331 | 477 | 133 |
-| **Average Findings Per Audit**<br>* Crit/High 1.02<br>* Medium 2.64<br>* Low 6.25<br>* Info 9<br>* Gas 2.51 |
+| **Total** _(54 reports)_                                                                  |                     |  16 |  39 | 168 | 447 | 550 | 140 |
+| **Average Findings Per Audit**<br>* Crit/High 1.02<br>* Medium 3.11<br>* Low 8.28<br>* Info 10.19<br>* Gas 2.59 |
 
 
 ## Hans
 
 | Report                                                                                    | Tech                | C   | H   | M   | L   | I   | G   |
 | ----------------------------------------------------------------------------------------- | ------------------- | --- | --- | --- | --- | --- | --- |
+| REDACTED AE V                                                                             | Vault, Lending, Real-World Assets, ERC7540, Formal Verification |   0 |   1 |  28 | 116 |  73 |   7 |
 | REDACTED KO A C                                                                           | TradFi, Real-World Assets, Fund Tokenization, Cross-Chain, LayerZero |   0 |   0 |   0 |   4 |   9 |   2 |
 | REDACTED OS C E                                                                           | Cross-Chain, Chainlink CCIP |   0 |   0 |   2 |  15 |  14 |   1 |
 | REDACTED MA O R R R                                                                       | TradFi, RWA, NFT, Real-Estate Tokenization |   0 |   0 |   4 |  20 |  22 |   1 |
@@ -1312,8 +1333,8 @@
 | [Stake Pet](./reports/2023-09-19-cyfrin-stakepet.pdf)                                     | Vault, Yield, NFT   | n/a |   2 |   1 |   2 |   0 |   6 |
 | [Woosh Deposit Vault](./reports/2023-09-06-cyfrin-woosh.pdf)                              | Vault               | n/a |   0 |   2 |   1 |   3 |   4 |
 | [Dolomite Margin](./reports/2023-08-26-cyfrin-dolomite-margin.pdf)                        | DEX, Leverage Trading, Vault | n/a |   0 |   5 |   6 |   4 |   0 |
-| **Total** _(40 reports)_                                                                  |                     |  23 |  45 | 110 | 183 | 213 | 115 |
-| **Average Findings Per Audit**<br>* Crit/High 1.7<br>* Medium 2.75<br>* Low 4.58<br>* Info 5.32<br>* Gas 2.88 |
+| **Total** _(41 reports)_                                                                  |                     |  23 |  46 | 138 | 299 | 286 | 122 |
+| **Average Findings Per Audit**<br>* Crit/High 1.68<br>* Medium 3.37<br>* Low 7.29<br>* Info 6.98<br>* Gas 2.98 |
 
 
 ## Farouk
@@ -1365,6 +1386,7 @@
 
 | Report                                                                                    | Tech                | C   | H   | M   | L   | I   | G   |
 | ----------------------------------------------------------------------------------------- | ------------------- | --- | --- | --- | --- | --- | --- |
+| REDACTED VI                                                                               | Stablecoin, AMM, UniswapV4 Hooks, Vault, Yield, ERC4626, ERC7540, Formal Verification |   0 |   3 |  14 |  26 |  12 |   0 |
 | REDACTED SE E D S A                                                                       | TradFi, Real-World Assets, Securities Tokenization, ERC-8056, Rebasing |   0 |   0 |   0 |   1 |   5 |   0 |
 | REDACTED SA M S                                                                           | Vault, Yield, Tranche, ERC4626, Restaking, Symbiotic |   0 |   5 |  29 |  35 |  29 |   0 |
 | REDACTED MA O R R R                                                                       | TradFi, RWA, NFT, Real-Estate Tokenization |   0 |   0 |   4 |  20 |  22 |   1 |
@@ -1398,14 +1420,15 @@
 | [VII Finance](./reports/2025-07-15-cyfrin-vii-v2.0.pdf)                                   | Euler V2, UniswapV3, UniswapV4, Lending, Vault |   1 |   2 |   2 |   3 |   2 |   0 |
 | [Remora Pledge](./reports/2025-07-04-cyfrin-remora-pledge-v2.0.pdf)                       | Real-World Assets, Real-Estate Tokenization, Yield, Crowdfunding |   3 |   3 |  17 |  13 |   9 |  12 |
 | REDACTED PD C                                                                             | Crowdfunding        |   1 |   1 |   2 |  15 |  13 |  16 |
-| **Total** _(33 reports)_                                                                  |                     |  27 |  58 | 156 | 258 | 357 | 127 |
-| **Average Findings Per Audit**<br>* Crit/High 2.58<br>* Medium 4.73<br>* Low 7.82<br>* Info 10.82<br>* Gas 3.85 |
+| **Total** _(34 reports)_                                                                  |                     |  27 |  61 | 170 | 284 | 369 | 127 |
+| **Average Findings Per Audit**<br>* Crit/High 2.59<br>* Medium 5<br>* Low 8.35<br>* Info 10.85<br>* Gas 3.74 |
 
 
 ## Alix40
 
 | Report                                                                                    | Tech                | C   | H   | M   | L   | I   | G   |
 | ----------------------------------------------------------------------------------------- | ------------------- | --- | --- | --- | --- | --- | --- |
+| REDACTED VI                                                                               | Stablecoin, AMM, UniswapV4 Hooks, Vault, Yield, ERC4626, ERC7540, Formal Verification |   0 |   3 |  14 |  26 |  12 |   0 |
 | [GlazeCorp](./reports/2026-10-31-cyfrin-glazecorp-v2.0.pdf)                               | Token Sale, AMM, UniswapV4 Hooks, Dutch Auction |   0 |   0 |   0 |   3 |   7 |   1 |
 | REDACTED SL E R                                                                           | Stablecoin, Vault, Yield, Real-World Assets, NFT |   1 |   4 |   8 |  11 |  14 |   0 |
 | REDACTED PS                                                                               | Stablecoin, CDP, Bonding Curve, Lending, DAO, Formal Verification |   1 |   0 |   4 |  14 |  19 |   0 |
@@ -1422,8 +1445,8 @@
 | [Parallel 3.1](./reports/2026-03-04-cyfrin-parallel3.1-v2.0.pdf), [(Human Formal Verf.)](./reports/2026-03-04-cyfrin-parallel3.1-FV-v2.0.pdf) | Stablecoin, Vault, Yield, Chainlink, Cross-Chain, Formal Verification |   0 |   1 |   5 |  10 |  10 |   1 |
 | REDACTED MK M R                                                                           | Merkle, Rewards     |   1 |   0 |   2 |   5 |   8 |   2 |
 | REDACTED SE                                                                               | Stablecoin, Lending, Vault |   5 |   5 |   6 |   4 |   1 |   4 |
-| **Total** _(16 reports)_                                                                  |                     |  11 |  23 |  57 | 119 | 167 |  26 |
-| **Average Findings Per Audit**<br>* Crit/High 2.12<br>* Medium 3.56<br>* Low 7.44<br>* Info 10.44<br>* Gas 1.62 |
+| **Total** _(17 reports)_                                                                  |                     |  11 |  26 |  71 | 145 | 179 |  26 |
+| **Average Findings Per Audit**<br>* Crit/High 2.18<br>* Medium 4.18<br>* Low 8.53<br>* Info 10.53<br>* Gas 1.53 |
 
 
 ## Raiders
