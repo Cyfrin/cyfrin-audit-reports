@@ -5,6 +5,7 @@
 | Audit Start | Audit End  | Report                                                                                    | Tech                | C   | H   | M   | L   | I   | G   |
 | ----------- | ---------- | ----------------------------------------------------------------------------------------- | ------------------- | --- | --- | --- | --- | --- | --- |
 | 2026-11-28  | 2026-11-29 | REDACTED SE E B B                                                                         | TradFi, Real-World Assets, Securities Tokenization, Cross-Chain, Wormhole |   0 |   0 |   1 |   7 |   4 |   0 |
+| 2026-11-26  | 2026-11-27 | REDACTED SE S J R M A O L                                                                 | TradFi, Real-World Assets, Securities Tokenization, Rust, Solana |   0 |   0 |   0 |   0 |  10 |   0 |
 | 2026-11-23  | 2026-11-27 | [Aragon Capital Tree](./reports/2026-12-07-cyfrin-aragon-capital-tree-v2.0.pdf)           | DAO, Treasury, Dutch Auction |   0 |   0 |   2 |  20 |  18 |   1 |
 | 2026-11-17  | 2026-11-23 | REDACTED AM S E                                                                           | TradFi, Cross-Chain, Payments, Stellar, Soroban, Rust |   0 |   0 |   0 |   8 |  12 |   2 |
 | 2026-11-12  | 2026-11-12 | [Securitize EVM On/Off Ramp](./reports/2026-11-13-cyfrin-securitize-evm-on-off-ramp-v2.0.pdf) | TradFi, Real-World Assets, Securities Tokenization, EIP-712, Signature Authorization |   0 |   0 |   0 |   1 |   0 |   0 |
@@ -317,7 +318,7 @@
 | 2023-03-10  | 2023-03-24 | [Beanstalk Wells v2.0](./reports/2023-06-16-cyfrin-beanstalk-wells.pdf)                   | Constant Func AMM   | n/a |   4 |   2 |   3 |  18 |   2 |
 | 2023-02-07  | 2023-02-24 | [Beanstalk Wells v0.1](./reports/2023-03-13-beanstalk_wells_v0.1.pdf)                     | Constant Func AMM   | n/a |   4 |   3 |   1 |  10 |   2 |
 | 2023-02-06  | 2023-02-13 | [LinkPool LiquidSDIndexPool](./reports/2023-03-07-linkpool_liquid_sd_index_pool.pdf)      | Liquid Staking      | n/a |   2 |   5 |  10 |   9 |  13 |
-|             | **Total**  |                                                                                           | _(313 reports)_ | 127 | 365 | 1080 | 2267 | 2474 | 881 |
+|             | **Total**  |                                                                                           | _(314 reports)_ | 127 | 365 | 1080 | 2267 | 2484 | 881 |
 
 
 ## Legend
@@ -338,6 +339,7 @@
 | Report                                                                                    | C   | H   | M   | L   | I   | G   |
 | ----------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- |
 | REDACTED SE E B B                                                                         |   0 |   0 |   1 |   7 |   4 |   0 |
+| REDACTED SE S J R M A O L                                                                 |   0 |   0 |   0 |   0 |  10 |   0 |
 | REDACTED AM S E                                                                           |   0 |   0 |   0 |   8 |  12 |   2 |
 | [Securitize EVM On/Off Ramp](./reports/2026-11-13-cyfrin-securitize-evm-on-off-ramp-v2.0.pdf) |   0 |   0 |   0 |   1 |   0 |   0 |
 | REDACTED SE E B O                                                                         |   0 |   0 |   7 |  14 |  22 |   0 |
@@ -434,8 +436,8 @@
 | [Securitize Vault V1](./reports/2024-08-10-cyfrin-securitize-vault-v1-v2.0.pdf)           |   1 |   0 |   0 |   1 |   4 |   1 |
 | [Securitize Redemptions](./reports/2024-07-18-cyfrin-securitize-redemptions-v2.0.pdf)     |   2 |   3 |   4 |   6 |   3 |   0 |
 | [Ondo Finance](./reports/2024-04-18-cyfrin-ondo-finance-v2.0.pdf)                         |   0 |   0 |   0 |   7 |   7 |  10 |
-| **Total** _(97 reports)_                                                                  |  31 |  74 | 320 | 793 | 769 | 237 |
-| **Average Findings Per Audit**<br>* Crit/High 1.08<br>* Medium 3.3<br>* Low 8.18<br>* Info 7.93<br>* Gas 2.44 |
+| **Total** _(98 reports)_                                                                  |  31 |  74 | 320 | 793 | 779 | 237 |
+| **Average Findings Per Audit**<br>* Crit/High 1.07<br>* Medium 3.27<br>* Low 8.09<br>* Info 7.95<br>* Gas 2.42 |
 
 
 ## ERC4626 / Vault / Yield
@@ -765,6 +767,7 @@
 
 | Report                                                                                    | C   | H   | M   | L   | I   | G   |
 | ----------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- |
+| REDACTED SE S J R M A O L                                                                 |   0 |   0 |   0 |   0 |  10 |   0 |
 | REDACTED SE C B                                                                           |   0 |   1 |   7 |  16 |   4 |   0 |
 | [OkuMoney](./reports/2026-11-12-cyfrin-okumoney-v2.0.pdf)                                 |   0 |   0 |   2 |   8 |   8 |   0 |
 | REDACTED SE S S 3                                                                         |   0 |   0 |   2 |  10 |   2 |   0 |
@@ -794,8 +797,8 @@
 | REDACTED LE S G                                                                           |   0 |   3 |   2 |   2 |   3 |   0 |
 | [Doryoku](./reports/2025-07-22-cyfrin-doryoku-v2.0.pdf)                                   |   0 |   2 |   0 |   4 |  11 |   0 |
 | [Securitize Solana Vault](./reports/2025-05-23-cyfrin-securitize-solana-vault-v2.0.pdf)   |   0 |   1 |   1 |   5 |   3 |   0 |
-| **Total** _(29 reports)_                                                                  |   4 |  39 |  95 | 219 | 247 |  24 |
-| **Average Findings Per Audit**<br>* Crit/High 1.48<br>* Medium 3.28<br>* Low 7.55<br>* Info 8.52<br>* Gas 0.83 |
+| **Total** _(30 reports)_                                                                  |   4 |  39 |  95 | 219 | 257 |  24 |
+| **Average Findings Per Audit**<br>* Crit/High 1.43<br>* Medium 3.17<br>* Low 7.3<br>* Info 8.57<br>* Gas 0.8 |
 
 
 ## Formal Verification
@@ -1341,6 +1344,7 @@
 
 | Report                                                                                    | Tech                | C   | H   | M   | L   | I   | G   |
 | ----------------------------------------------------------------------------------------- | ------------------- | --- | --- | --- | --- | --- | --- |
+| REDACTED SE S J R M A O L                                                                 | TradFi, Real-World Assets, Securities Tokenization, Rust, Solana |   0 |   0 |   0 |   0 |  10 |   0 |
 | REDACTED AM S E                                                                           | TradFi, Cross-Chain, Payments, Stellar, Soroban, Rust |   0 |   0 |   0 |   8 |  12 |   2 |
 | REDACTED AD W                                                                             | Gaming, NFT, Cross-Chain, Bridge, Cryptography, BLS12-381 |   0 |   0 |   1 |  20 |  10 |   0 |
 | [Highway Substrate Foreign Asset Transfers](./reports/2026-11-03-cyfrin-highway-substrate-foreign-asset-transfers-v2.0.pdf) | Cross-Chain, Bridge, Substrate, Rust, Cryptography, BLS12-381 |   0 |   0 |   0 |  17 |   4 |   0 |
@@ -1378,8 +1382,8 @@
 | [Dolomite Proof Of Liquidity Vaults](./reports/2025-04-24-cyfrin-dolomite-POLVaults-v2.0.pdf) | DEX, Leverage Trading, Vault |   0 |   1 |   1 |   3 |   3 |   1 |
 | [Linea SpinGame](./reports/2025-03-19-cyfrin-linea-spingame-v2.0.pdf)                     | Lottery, NFT, Gelato VRF |   0 |   0 |   1 |   3 |   4 |   0 |
 | REDACTED LA                                                                               | TradFi, Real-World Assets, Securities Tokenization, Rust, ZK |   0 |   0 |   4 |   3 |   4 |   0 |
-| **Total** _(37 reports)_                                                                  |                     |   9 |  43 | 117 | 297 | 243 |  45 |
-| **Average Findings Per Audit**<br>* Crit/High 1.41<br>* Medium 3.16<br>* Low 8.03<br>* Info 6.57<br>* Gas 1.22 |
+| **Total** _(38 reports)_                                                                  |                     |   9 |  43 | 117 | 297 | 253 |  45 |
+| **Average Findings Per Audit**<br>* Crit/High 1.37<br>* Medium 3.08<br>* Low 7.82<br>* Info 6.66<br>* Gas 1.18 |
 
 
 ## Stalin
