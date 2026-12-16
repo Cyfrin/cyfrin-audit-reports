@@ -4,8 +4,11 @@
 
 | Audit Start | Audit End  | Report                                                                                    | Tech                | C   | H   | M   | L   | I   | G   |
 | ----------- | ---------- | ----------------------------------------------------------------------------------------- | ------------------- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10  | 2026-12-11 | REDACTED SE E M B                                                                         | TradFi, Real-World Assets, Securities Tokenization |   0 |   0 |   4 |   8 |   6 |   0 |
+| 2026-11-30  | 2026-12-10 | REDACTED SE S V P                                                                         | TradFi, Real-World Assets, Securities Tokenization, Rust, Solana, Token-2022, sRFC-37 |   0 |   0 |   2 |   6 |  15 |   0 |
 | 2026-11-28  | 2026-11-29 | REDACTED SE E B B                                                                         | TradFi, Real-World Assets, Securities Tokenization, Cross-Chain, Wormhole |   0 |   0 |   1 |   7 |   4 |   0 |
 | 2026-11-26  | 2026-11-27 | REDACTED SE S J R M A O L                                                                 | TradFi, Real-World Assets, Securities Tokenization, Rust, Solana |   0 |   0 |   0 |   0 |  10 |   0 |
+| 2026-11-24  | 2026-11-25 | [Tangem Gacha Vault](./reports/2026-12-10-cyfrin-tangem-gacha-vault-v2.0.pdf)             | Solana, Rust, Payments, Smart Wallet, Gaming |   0 |   0 |   0 |   2 |   9 |   0 |
 | 2026-11-23  | 2026-11-27 | [Aragon Capital Tree](./reports/2026-12-07-cyfrin-aragon-capital-tree-v2.0.pdf)           | DAO, Treasury, Dutch Auction |   0 |   0 |   2 |  20 |  18 |   1 |
 | 2026-11-17  | 2026-11-23 | REDACTED AM S E                                                                           | TradFi, Cross-Chain, Payments, Stellar, Soroban, Rust |   0 |   0 |   0 |   8 |  12 |   2 |
 | 2026-11-12  | 2026-11-12 | [Securitize EVM On/Off Ramp](./reports/2026-11-13-cyfrin-securitize-evm-on-off-ramp-v2.0.pdf) | TradFi, Real-World Assets, Securities Tokenization, EIP-712, Signature Authorization |   0 |   0 |   0 |   1 |   0 |   0 |
@@ -318,7 +321,7 @@
 | 2023-03-10  | 2023-03-24 | [Beanstalk Wells v2.0](./reports/2023-06-16-cyfrin-beanstalk-wells.pdf)                   | Constant Func AMM   | n/a |   4 |   2 |   3 |  18 |   2 |
 | 2023-02-07  | 2023-02-24 | [Beanstalk Wells v0.1](./reports/2023-03-13-beanstalk_wells_v0.1.pdf)                     | Constant Func AMM   | n/a |   4 |   3 |   1 |  10 |   2 |
 | 2023-02-06  | 2023-02-13 | [LinkPool LiquidSDIndexPool](./reports/2023-03-07-linkpool_liquid_sd_index_pool.pdf)      | Liquid Staking      | n/a |   2 |   5 |  10 |   9 |  13 |
-|             | **Total**  |                                                                                           | _(314 reports)_ | 127 | 365 | 1080 | 2267 | 2484 | 881 |
+|             | **Total**  |                                                                                           | _(317 reports)_ | 127 | 365 | 1086 | 2283 | 2514 | 881 |
 
 
 ## Legend
@@ -338,6 +341,8 @@
 
 | Report                                                                                    | C   | H   | M   | L   | I   | G   |
 | ----------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- |
+| REDACTED SE E M B                                                                         |   0 |   0 |   4 |   8 |   6 |   0 |
+| REDACTED SE S V P                                                                         |   0 |   0 |   2 |   6 |  15 |   0 |
 | REDACTED SE E B B                                                                         |   0 |   0 |   1 |   7 |   4 |   0 |
 | REDACTED SE S J R M A O L                                                                 |   0 |   0 |   0 |   0 |  10 |   0 |
 | REDACTED AM S E                                                                           |   0 |   0 |   0 |   8 |  12 |   2 |
@@ -436,8 +441,8 @@
 | [Securitize Vault V1](./reports/2024-08-10-cyfrin-securitize-vault-v1-v2.0.pdf)           |   1 |   0 |   0 |   1 |   4 |   1 |
 | [Securitize Redemptions](./reports/2024-07-18-cyfrin-securitize-redemptions-v2.0.pdf)     |   2 |   3 |   4 |   6 |   3 |   0 |
 | [Ondo Finance](./reports/2024-04-18-cyfrin-ondo-finance-v2.0.pdf)                         |   0 |   0 |   0 |   7 |   7 |  10 |
-| **Total** _(98 reports)_                                                                  |  31 |  74 | 320 | 793 | 779 | 237 |
-| **Average Findings Per Audit**<br>* Crit/High 1.07<br>* Medium 3.27<br>* Low 8.09<br>* Info 7.95<br>* Gas 2.42 |
+| **Total** _(100 reports)_                                                                 |  31 |  74 | 326 | 807 | 800 | 237 |
+| **Average Findings Per Audit**<br>* Crit/High 1.05<br>* Medium 3.26<br>* Low 8.07<br>* Info 8<br>* Gas 2.37 |
 
 
 ## ERC4626 / Vault / Yield
@@ -725,6 +730,46 @@
 | **Average Findings Per Audit**<br>* Crit/High 2.84<br>* Medium 5.31<br>* Low 8.88<br>* Info 9.19<br>* Gas 3.53 |
 
 
+## Solana
+
+| Report                                                                                    | C   | H   | M   | L   | I   | G   |
+| ----------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- |
+| REDACTED SE S V P                                                                         |   0 |   0 |   2 |   6 |  15 |   0 |
+| REDACTED SE S J R M A O L                                                                 |   0 |   0 |   0 |   0 |  10 |   0 |
+| [Tangem Gacha Vault](./reports/2026-12-10-cyfrin-tangem-gacha-vault-v2.0.pdf)             |   0 |   0 |   0 |   2 |   9 |   0 |
+| REDACTED SE C B                                                                           |   0 |   1 |   7 |  16 |   4 |   0 |
+| [OkuMoney](./reports/2026-11-12-cyfrin-okumoney-v2.0.pdf)                                 |   0 |   0 |   2 |   8 |   8 |   0 |
+| REDACTED SE S S 3                                                                         |   0 |   0 |   2 |  10 |   2 |   0 |
+| REDACTED SE E S D                                                                         |   0 |   0 |   0 |   4 |   1 |   0 |
+| [Securitize SVM Jump Router Market Account](./reports/2026-09-29-cyfrin-securitize-svm-jump-router-market-account-v2.0.pdf) |   0 |   0 |   0 |   0 |   2 |   0 |
+| [Securitize SVM Vault Registrar SPL ACL](./reports/2026-09-17-cyfrin-securitize-svm-vaultregistrar-spl-acl-v2.0.pdf) |   0 |   0 |   0 |   5 |   6 |   1 |
+| REDACTED SE Y O I                                                                         |   0 |   0 |   0 |   0 |   3 |   0 |
+| [Highway Solana](./reports/2026-09-29-cyfrin-highway-solana-v2.1.pdf)                     |   1 |   1 |   3 |  40 |  33 |   2 |
+| REDACTED SE O                                                                             |   0 |   0 |   1 |   7 |   9 |   2 |
+| REDACTED IE R S                                                                           |   1 |   6 |  17 |  37 |  41 |   5 |
+| [Securitize Bridge ACL Ext](./reports/2026-07-30-cyfrin-securitize-svm-bridge-acl-support-v2.0.pdf) |   0 |   0 |   0 |   4 |   7 |   1 |
+| [Securitize SVM Jump Router](./reports/2026-06-09-cyfrin-securitize-svm-jump-router-v2.0.pdf) |   0 |   0 |   0 |   5 |  13 |   1 |
+| REDACTED SE Y S                                                                           |   0 |   0 |   0 |  13 |  16 |   1 |
+| [Securitize SVM Whitelist ACL Support](./reports/2026-06-02-cyfrin-securitize-svm-whitelist-acl-support-v2.0.pdf) |   0 |   0 |   0 |   1 |   4 |   0 |
+| REDACTED PE S U A                                                                         |   0 |   1 |   3 |   4 |   8 |   4 |
+| [Securitize Solana Bridge](./reports/2026-04-30-cyfrin-securitize-solana-bridge-v2.1.pdf) |   0 |   2 |   7 |  13 |  17 |   5 |
+| [Securitize Solana SPL ACL](./reports/2026-03-17-cyfrin-securitize-solana-spl-acl-v2.0.pdf) |   0 |   0 |   1 |   2 |   6 |   1 |
+| [Securitize Solana Whitelister](./reports/2026-09-17-cyfrin-securitize-solana-whitelister-v2.0.pdf) |   0 |   0 |   1 |   1 |   6 |   1 |
+| [Atum Solana Escrow V2](./reports/2026-04-02-cyfrin-atum-solana-v2-v2.0.pdf)              |   0 |   0 |   1 |   3 |   1 |   0 |
+| [Securitize Solana On/Off Ramp](./reports/2026-02-19-cyfrin-securitize-svm-on-off-ramp-v2.0.pdf) |   1 |   0 |   1 |   9 |   6 |   0 |
+| Securitize Solana Whitelist [[DSToken](./reports/2025-11-07-cyfrin-securitize-dstoken-whitelist-svm-v2.0.pdf), [SPL Token](./reports/2025-10-31-cyfrin-securitize-spltoken-whitelist-v2.0.pdf)] |   0 |   0 |   0 |   0 |   3 |   0 |
+| [Deriverse DEX](./reports/2025-12-15-cyfrin-deriverse-dex-v2.0.pdf), [(Human Formal Verf.)](./reports/2025-12-15-cyfrin-deriverse-dex-fv-v2.0.pdf) |   0 |  20 |  37 |  18 |  24 |   0 |
+| REDACTED SN D                                                                             |   0 |   1 |   3 |   3 |   2 |   0 |
+| REDACTED MK T                                                                             |   0 |   0 |   2 |   2 |   2 |   0 |
+| [Atum Solana](./reports/2025-08-29-cyfrin-atum-solana-v2.0.pdf)                           |   1 |   0 |   2 |   2 |   3 |   0 |
+| [Securitize Solana Redemption](./reports/2025-08-29-cyfrin-securitize-solana-redemption-v2.0.pdf) |   0 |   1 |   2 |   1 |   3 |   0 |
+| REDACTED LE S G                                                                           |   0 |   3 |   2 |   2 |   3 |   0 |
+| [Doryoku](./reports/2025-07-22-cyfrin-doryoku-v2.0.pdf)                                   |   0 |   2 |   0 |   4 |  11 |   0 |
+| [Securitize Solana Vault](./reports/2025-05-23-cyfrin-securitize-solana-vault-v2.0.pdf)   |   0 |   1 |   1 |   5 |   3 |   0 |
+| **Total** _(32 reports)_                                                                  |   4 |  39 |  97 | 227 | 281 |  24 |
+| **Average Findings Per Audit**<br>* Crit/High 1.34<br>* Medium 3.03<br>* Low 7.09<br>* Info 8.78<br>* Gas 0.75 |
+
+
 ## Chainlink Integration
 
 | Report                                                                                    | C   | H   | M   | L   | I   | G   |
@@ -761,44 +806,6 @@
 | [EARNM MysteryBox](./reports/2023-11-20-cyfrin-mode-earnm-v2.0.pdf)                       |   2 |   3 |   2 |   1 |   4 |   8 |
 | **Total** _(30 reports)_                                                                  |  11 |  40 | 149 | 361 | 280 |  97 |
 | **Average Findings Per Audit**<br>* Crit/High 1.7<br>* Medium 4.97<br>* Low 12.03<br>* Info 9.33<br>* Gas 3.23 |
-
-
-## Solana
-
-| Report                                                                                    | C   | H   | M   | L   | I   | G   |
-| ----------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- |
-| REDACTED SE S J R M A O L                                                                 |   0 |   0 |   0 |   0 |  10 |   0 |
-| REDACTED SE C B                                                                           |   0 |   1 |   7 |  16 |   4 |   0 |
-| [OkuMoney](./reports/2026-11-12-cyfrin-okumoney-v2.0.pdf)                                 |   0 |   0 |   2 |   8 |   8 |   0 |
-| REDACTED SE S S 3                                                                         |   0 |   0 |   2 |  10 |   2 |   0 |
-| REDACTED SE E S D                                                                         |   0 |   0 |   0 |   4 |   1 |   0 |
-| [Securitize SVM Jump Router Market Account](./reports/2026-09-29-cyfrin-securitize-svm-jump-router-market-account-v2.0.pdf) |   0 |   0 |   0 |   0 |   2 |   0 |
-| [Securitize SVM Vault Registrar SPL ACL](./reports/2026-09-17-cyfrin-securitize-svm-vaultregistrar-spl-acl-v2.0.pdf) |   0 |   0 |   0 |   5 |   6 |   1 |
-| REDACTED SE Y O I                                                                         |   0 |   0 |   0 |   0 |   3 |   0 |
-| [Highway Solana](./reports/2026-09-29-cyfrin-highway-solana-v2.1.pdf)                     |   1 |   1 |   3 |  40 |  33 |   2 |
-| REDACTED SE O                                                                             |   0 |   0 |   1 |   7 |   9 |   2 |
-| REDACTED IE R S                                                                           |   1 |   6 |  17 |  37 |  41 |   5 |
-| [Securitize Bridge ACL Ext](./reports/2026-07-30-cyfrin-securitize-svm-bridge-acl-support-v2.0.pdf) |   0 |   0 |   0 |   4 |   7 |   1 |
-| [Securitize SVM Jump Router](./reports/2026-06-09-cyfrin-securitize-svm-jump-router-v2.0.pdf) |   0 |   0 |   0 |   5 |  13 |   1 |
-| REDACTED SE Y S                                                                           |   0 |   0 |   0 |  13 |  16 |   1 |
-| [Securitize SVM Whitelist ACL Support](./reports/2026-06-02-cyfrin-securitize-svm-whitelist-acl-support-v2.0.pdf) |   0 |   0 |   0 |   1 |   4 |   0 |
-| REDACTED PE S U A                                                                         |   0 |   1 |   3 |   4 |   8 |   4 |
-| [Securitize Solana Bridge](./reports/2026-04-30-cyfrin-securitize-solana-bridge-v2.1.pdf) |   0 |   2 |   7 |  13 |  17 |   5 |
-| [Securitize Solana SPL ACL](./reports/2026-03-17-cyfrin-securitize-solana-spl-acl-v2.0.pdf) |   0 |   0 |   1 |   2 |   6 |   1 |
-| [Securitize Solana Whitelister](./reports/2026-09-17-cyfrin-securitize-solana-whitelister-v2.0.pdf) |   0 |   0 |   1 |   1 |   6 |   1 |
-| [Atum Solana Escrow V2](./reports/2026-04-02-cyfrin-atum-solana-v2-v2.0.pdf)              |   0 |   0 |   1 |   3 |   1 |   0 |
-| [Securitize Solana On/Off Ramp](./reports/2026-02-19-cyfrin-securitize-svm-on-off-ramp-v2.0.pdf) |   1 |   0 |   1 |   9 |   6 |   0 |
-| Securitize Solana Whitelist [[DSToken](./reports/2025-11-07-cyfrin-securitize-dstoken-whitelist-svm-v2.0.pdf), [SPL Token](./reports/2025-10-31-cyfrin-securitize-spltoken-whitelist-v2.0.pdf)] |   0 |   0 |   0 |   0 |   3 |   0 |
-| [Deriverse DEX](./reports/2025-12-15-cyfrin-deriverse-dex-v2.0.pdf), [(Human Formal Verf.)](./reports/2025-12-15-cyfrin-deriverse-dex-fv-v2.0.pdf) |   0 |  20 |  37 |  18 |  24 |   0 |
-| REDACTED SN D                                                                             |   0 |   1 |   3 |   3 |   2 |   0 |
-| REDACTED MK T                                                                             |   0 |   0 |   2 |   2 |   2 |   0 |
-| [Atum Solana](./reports/2025-08-29-cyfrin-atum-solana-v2.0.pdf)                           |   1 |   0 |   2 |   2 |   3 |   0 |
-| [Securitize Solana Redemption](./reports/2025-08-29-cyfrin-securitize-solana-redemption-v2.0.pdf) |   0 |   1 |   2 |   1 |   3 |   0 |
-| REDACTED LE S G                                                                           |   0 |   3 |   2 |   2 |   3 |   0 |
-| [Doryoku](./reports/2025-07-22-cyfrin-doryoku-v2.0.pdf)                                   |   0 |   2 |   0 |   4 |  11 |   0 |
-| [Securitize Solana Vault](./reports/2025-05-23-cyfrin-securitize-solana-vault-v2.0.pdf)   |   0 |   1 |   1 |   5 |   3 |   0 |
-| **Total** _(30 reports)_                                                                  |   4 |  39 |  95 | 219 | 257 |  24 |
-| **Average Findings Per Audit**<br>* Crit/High 1.43<br>* Medium 3.17<br>* Low 7.3<br>* Info 8.57<br>* Gas 0.8 |
 
 
 ## Formal Verification
@@ -917,6 +924,31 @@
 | **Average Findings Per Audit**<br>* Crit/High 3.71<br>* Medium 8.88<br>* Low 13.76<br>* Info 10.76<br>* Gas 2.35 |
 
 
+## ERC4337 / Account Abstraction / Smart Wallet
+
+| Report                                                                                    | C   | H   | M   | L   | I   | G   |
+| ----------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- |
+| [Tangem Gacha Vault](./reports/2026-12-10-cyfrin-tangem-gacha-vault-v2.0.pdf)             |   0 |   0 |   0 |   2 |   9 |   0 |
+| [Yieldy EVM Contracts](./reports/2026-11-12-cyfrin-yieldy-evm-contracts-v2.0.pdf)         |   0 |   0 |   1 |  22 |  16 |   5 |
+| REDACTED MK V M H                                                                         |   0 |   0 |   0 |   4 |   7 |   0 |
+| REDACTED MK C V A                                                                         |   0 |   0 |   0 |   1 |   8 |   0 |
+| REDACTED ZK S                                                                             |   0 |   0 |   0 |   7 |  17 |   3 |
+| REDACTED MK A R E                                                                         |   0 |   0 |   0 |   0 |   1 |   0 |
+| [Molecule OnChainLab](./reports/2026-05-12-cyfrin-molecule-onchainlab-v2.0.pdf)           |   1 |   2 |   4 |  11 |  13 |   5 |
+| [MetaMask Veda Adapter](./reports/2026-04-20-cyfrin-metamask-veda-adapter-v2.0.pdf)       |   0 |   0 |   0 |   3 |   2 |   2 |
+| REDACTED PE S U A                                                                         |   0 |   1 |   3 |   4 |   8 |   4 |
+| REDACTED PE E U A                                                                         |   0 |   0 |   4 |   9 |   2 |   0 |
+| REDACTED RA S A                                                                           |   0 |   3 |   2 |   2 |   2 |   0 |
+| [Metamask Delegation Framework 5](./reports/2025-09-01-cyfrin-metamask-TotalBalanceEnforcer-v2.0.pdf) |   0 |   1 |   0 |   1 |   3 |   0 |
+| [Pecunity Strategy Builder Plugin](./reports/2025-07-17-cyfrin-pecunity-v2.0.pdf)         |   0 |   1 |   5 |   3 |   4 |   3 |
+| [Metamask Delegation Framework 4](./reports/2025-05-07-cyfrin-metamask-delegationFramework-part4-v2.0.pdf) |   0 |   0 |   0 |   0 |   2 |   0 |
+| [Metamask Delegation Framework 3](./reports/2025-05-01-cyfrin-metamask-delegationFramework-part3-v2.0.pdf) |   0 |   0 |   0 |   0 |   2 |   0 |
+| [Metamask Delegation Framework 2](./reports/2025-04-01-cyfrin-Metamask-DelegationFramework2-v2.0.pdf) |   0 |   0 |   4 |   2 |   1 |   3 |
+| [Metamask Delegation Framework 1](./reports/2025-03-18-cyfrin-Metamask-DelegationFramework1-v2.0.pdf) |   0 |   1 |   2 |   5 |   4 |   1 |
+| **Total** _(17 reports)_                                                                  |   1 |   9 |  25 |  76 | 101 |  26 |
+| **Average Findings Per Audit**<br>* Crit/High 0.59<br>* Medium 1.47<br>* Low 4.47<br>* Info 5.94<br>* Gas 1.53 |
+
+
 ## UniswapV4 Hooks
 
 | Report                                                                                    | C   | H   | M   | L   | I   | G   |
@@ -939,30 +971,6 @@
 | [Paladin Valkyrie](./reports/2025-03-12-cyfrin-paladin-valkyrie-v2.0.pdf)                 |   3 |  12 |   7 |   7 |   6 |   6 |
 | **Total** _(16 reports)_                                                                  |  13 |  36 |  75 | 147 | 150 |  52 |
 | **Average Findings Per Audit**<br>* Crit/High 3.06<br>* Medium 4.69<br>* Low 9.19<br>* Info 9.38<br>* Gas 3.25 |
-
-
-## ERC4337 / Account Abstraction / Smart Wallet
-
-| Report                                                                                    | C   | H   | M   | L   | I   | G   |
-| ----------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- |
-| [Yieldy EVM Contracts](./reports/2026-11-12-cyfrin-yieldy-evm-contracts-v2.0.pdf)         |   0 |   0 |   1 |  22 |  16 |   5 |
-| REDACTED MK V M H                                                                         |   0 |   0 |   0 |   4 |   7 |   0 |
-| REDACTED MK C V A                                                                         |   0 |   0 |   0 |   1 |   8 |   0 |
-| REDACTED ZK S                                                                             |   0 |   0 |   0 |   7 |  17 |   3 |
-| REDACTED MK A R E                                                                         |   0 |   0 |   0 |   0 |   1 |   0 |
-| [Molecule OnChainLab](./reports/2026-05-12-cyfrin-molecule-onchainlab-v2.0.pdf)           |   1 |   2 |   4 |  11 |  13 |   5 |
-| [MetaMask Veda Adapter](./reports/2026-04-20-cyfrin-metamask-veda-adapter-v2.0.pdf)       |   0 |   0 |   0 |   3 |   2 |   2 |
-| REDACTED PE S U A                                                                         |   0 |   1 |   3 |   4 |   8 |   4 |
-| REDACTED PE E U A                                                                         |   0 |   0 |   4 |   9 |   2 |   0 |
-| REDACTED RA S A                                                                           |   0 |   3 |   2 |   2 |   2 |   0 |
-| [Metamask Delegation Framework 5](./reports/2025-09-01-cyfrin-metamask-TotalBalanceEnforcer-v2.0.pdf) |   0 |   1 |   0 |   1 |   3 |   0 |
-| [Pecunity Strategy Builder Plugin](./reports/2025-07-17-cyfrin-pecunity-v2.0.pdf)         |   0 |   1 |   5 |   3 |   4 |   3 |
-| [Metamask Delegation Framework 4](./reports/2025-05-07-cyfrin-metamask-delegationFramework-part4-v2.0.pdf) |   0 |   0 |   0 |   0 |   2 |   0 |
-| [Metamask Delegation Framework 3](./reports/2025-05-01-cyfrin-metamask-delegationFramework-part3-v2.0.pdf) |   0 |   0 |   0 |   0 |   2 |   0 |
-| [Metamask Delegation Framework 2](./reports/2025-04-01-cyfrin-Metamask-DelegationFramework2-v2.0.pdf) |   0 |   0 |   4 |   2 |   1 |   3 |
-| [Metamask Delegation Framework 1](./reports/2025-03-18-cyfrin-Metamask-DelegationFramework1-v2.0.pdf) |   0 |   1 |   2 |   5 |   4 |   1 |
-| **Total** _(16 reports)_                                                                  |   1 |   9 |  25 |  74 |  92 |  26 |
-| **Average Findings Per Audit**<br>* Crit/High 0.62<br>* Medium 1.56<br>* Low 4.62<br>* Info 5.75<br>* Gas 1.62 |
 
 
 ## Token Sale / Crowd Funding
@@ -990,6 +998,7 @@
 
 | Report                                                                                    | C   | H   | M   | L   | I   | G   |
 | ----------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- |
+| [Tangem Gacha Vault](./reports/2026-12-10-cyfrin-tangem-gacha-vault-v2.0.pdf)             |   0 |   0 |   0 |   2 |   9 |   0 |
 | REDACTED AD W                                                                             |   0 |   0 |   1 |  20 |  10 |   0 |
 | REDACTED AD                                                                               |   0 |   0 |   0 |   4 |   9 |   7 |
 | [WannaBetV2](./reports/2025-12-24-cyfrin-wannabetv2-v2.0.pdf)                             |   0 |   0 |   3 |   4 |  11 |   5 |
@@ -1000,8 +1009,8 @@
 | [Linea SpinGame](./reports/2025-03-19-cyfrin-linea-spingame-v2.0.pdf)                     |   0 |   0 |   1 |   3 |   4 |   0 |
 | [EARNM DropBox](./reports/2024-08-15-cyfrin-earnm-dropbox-v2.0.pdf)                       |   1 |   0 |   2 |   2 |   7 |  25 |
 | [EARNM MysteryBox](./reports/2023-11-20-cyfrin-mode-earnm-v2.0.pdf)                       |   2 |   3 |   2 |   1 |   4 |   8 |
-| **Total** _(10 reports)_                                                                  |   6 |  12 |  27 |  67 |  87 |  62 |
-| **Average Findings Per Audit**<br>* Crit/High 1.8<br>* Medium 2.7<br>* Low 6.7<br>* Info 8.7<br>* Gas 6.2 |
+| **Total** _(11 reports)_                                                                  |   6 |  12 |  27 |  69 |  96 |  62 |
+| **Average Findings Per Audit**<br>* Crit/High 1.64<br>* Medium 2.45<br>* Low 6.27<br>* Info 8.73<br>* Gas 5.64 |
 
 
 ## ZK / Cryptography
@@ -1295,7 +1304,9 @@
 
 | Report                                                                                    | Tech                | C   | H   | M   | L   | I   | G   |
 | ----------------------------------------------------------------------------------------- | ------------------- | --- | --- | --- | --- | --- | --- |
+| REDACTED SE S V P                                                                         | TradFi, Real-World Assets, Securities Tokenization, Rust, Solana, Token-2022, sRFC-37 |   0 |   0 |   2 |   6 |  15 |   0 |
 | REDACTED SE S J R M A O L                                                                 | TradFi, Real-World Assets, Securities Tokenization, Rust, Solana |   0 |   0 |   0 |   0 |  10 |   0 |
+| [Tangem Gacha Vault](./reports/2026-12-10-cyfrin-tangem-gacha-vault-v2.0.pdf)             | Solana, Rust, Payments, Smart Wallet, Gaming |   0 |   0 |   0 |   2 |   9 |   0 |
 | REDACTED AM S E                                                                           | TradFi, Cross-Chain, Payments, Stellar, Soroban, Rust |   0 |   0 |   0 |   8 |  12 |   2 |
 | REDACTED AD W                                                                             | Gaming, NFT, Cross-Chain, Bridge, Cryptography, BLS12-381 |   0 |   0 |   1 |  20 |  10 |   0 |
 | [Highway Substrate Foreign Asset Transfers](./reports/2026-11-03-cyfrin-highway-substrate-foreign-asset-transfers-v2.0.pdf) | Cross-Chain, Bridge, Substrate, Rust, Cryptography, BLS12-381 |   0 |   0 |   0 |  17 |   4 |   0 |
@@ -1333,8 +1344,8 @@
 | [Dolomite Proof Of Liquidity Vaults](./reports/2025-04-24-cyfrin-dolomite-POLVaults-v2.0.pdf) | DEX, Leverage Trading, Vault |   0 |   1 |   1 |   3 |   3 |   1 |
 | [Linea SpinGame](./reports/2025-03-19-cyfrin-linea-spingame-v2.0.pdf)                     | Lottery, NFT, Gelato VRF |   0 |   0 |   1 |   3 |   4 |   0 |
 | REDACTED LA                                                                               | TradFi, Real-World Assets, Securities Tokenization, Rust, ZK |   0 |   0 |   4 |   3 |   4 |   0 |
-| **Total** _(38 reports)_                                                                  |                     |   9 |  43 | 117 | 297 | 253 |  45 |
-| **Average Findings Per Audit**<br>* Crit/High 1.37<br>* Medium 3.08<br>* Low 7.82<br>* Info 6.66<br>* Gas 1.18 |
+| **Total** _(40 reports)_                                                                  |                     |   9 |  43 | 119 | 305 | 277 |  45 |
+| **Average Findings Per Audit**<br>* Crit/High 1.3<br>* Medium 2.98<br>* Low 7.62<br>* Info 6.92<br>* Gas 1.12 |
 
 
 ## Stalin
